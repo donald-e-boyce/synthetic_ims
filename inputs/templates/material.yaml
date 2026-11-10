@@ -1,0 +1,5 @@
+material:
+  definitions: {include}/materials.h5
+  active: {material}
+  tth_width: 1.0  # defaults to 0.25 degrees
+  dmin: 0.7

@@ -1,0 +1,4 @@
+analysis_name: {outputs}/{name}
+new_file_placement: on
+
+multiprocessing: 1

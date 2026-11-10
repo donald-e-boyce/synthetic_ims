@@ -1,0 +1,18 @@
+
+fit_grains:
+  do_fit: true # if false, extracts grains but doesn't fit. defaults to true
+
+  # estimate: null
+
+  npdiv: 4
+
+  threshold: 0
+
+  tolerance:
+    tth:   [0.5, 0.5, 0.5]
+    eta:   [1.0, 1.0, 1.0]
+    omega: [0.5, 0.5, 0.5]
+
+  # refit: [1.5, 2]
+
+  sfacmin: 0.05

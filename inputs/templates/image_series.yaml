@@ -1,0 +1,7 @@
+
+image_series:
+  format: frame-cache
+  data:
+    - file: {imageseries}
+      args: {{}}
+      panel: {detector}
