@@ -1,0 +1,43 @@
+id: instrument
+beam:
+  energy: 80.725
+  vector:
+    azimuth: 90.0
+    polar_angle: 90.0
+
+detectors:
+  2000x:
+    buffer:
+    - 2
+    - 2
+    distortion:
+      function_name: GE_41RT
+      parameters:
+      - 0.0
+      - 0.0
+      - 0.0
+      - 2.0
+      - 2.0
+      - 2.0
+    pixels:
+      columns: 2000
+      rows: 2000
+      size:
+      - 0.2
+      - 0.2
+    saturation_level: 14000.0
+    transform:
+      tilt:
+      - 0.0
+      - 0.0
+      - 0.0
+      translation:
+      - 0.0
+      - 0.0
+      - -1000.0
+oscillation_stage:
+  chi: 0.0
+  translation:
+  - 0.0
+  - 0.0
+  - 0.0
