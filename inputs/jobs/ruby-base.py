@@ -6,8 +6,13 @@ from utils import Options, GrainParams, JobInputs
 
 matl = "ruby"
 base_tag = "base"
+det = "200x"
+det = "dexela-mono"
+det = "1000x"
+det = "2000x"
+det = "4000x"
 
-opts = Options(f"{base_tag}-1000x", matl, detector="1000x")
+opts = Options(f"{base_tag}/{det}", matl, detector=det)
 grains = GrainParams()
 
 jobs = [JobInputs(opts, grains)]
